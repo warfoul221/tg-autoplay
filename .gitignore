@@ -1,0 +1,13 @@
+tdlib_session/
+.tg_scroll.pid
+config.json
+mpv_portable/
+mpv_archive.tmp
+*.exe
+*.dll
+test_mpv.py
+tg_auto_next2.py
+__pycache__/
+*.py[cod]
+.venv/
+venv/
